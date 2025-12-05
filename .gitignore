@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Environment variables
+.env
+.env.local
+
+# Streamlit secrets (locale) - CRITICO: contiene credenziali OAuth
+.streamlit/secrets.toml
+
+# Google OAuth credentials files
+client_secret*.json
+*credentials*.json
+*client_secret*.json
+
+# Google Auth tokens
+token.json
+credentials.json
+token.pickle
+*.pickle
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
